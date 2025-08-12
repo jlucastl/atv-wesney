@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cabecalho {
+    width: 100%;
+    background-color: brown;
+    padding: 10px 0px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+    align-items: center;
+}
+#cabecalho img {
+    width: 3vw;
+}
+#cabecalho h1{
+    text-align: center;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5vw;
+    align-items: center;
+    height: 50vh;
+}
+
+.sobre {
+    color: red;
+    background-color: rgba(250, 250, 250, 0);
+    padding: 10px;
+    box-shadow: 0px 0px 20px rgb(189, 189, 189);
+    border-radius: 2rem;
+    font-weight: bold;
+}
+.tabela tbody{
+    color: red;
+}
+.tabela table{
+    border: 1px solid blue;
+    border-radius: .3rem;
+    padding: 3px;
+}
+#rodape {
+    position: fixed;
+    bottom: 0;
+    background-color: brown;
+    width: 100%;
+    padding: 10px 0px;
+    color: white;
+}
+
+
